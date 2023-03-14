@@ -19,6 +19,5 @@
 * The web application shall allow users to find their stories under the My Stories tab.
 * The web application shall recure to enter the title of the story.
 * The web application shall allow users to follow other users.
-* The web application shall display a map.
 * The web application shall display only the titles of the stories if the user is not registered.
 
