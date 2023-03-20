@@ -1,0 +1,1 @@
+Figma Page of the mockup: https://www.figma.com/file/nK6ssFbIQs1jPPXaV2f5pD/MockUp-StoryTeller?node-id=0%3A1&t=QLIVEWybYuppZCrA-1
